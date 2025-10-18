@@ -1,0 +1,21 @@
+fn add(a, b) {
+    return a + b;
+}
+
+fn mul(a, b) {
+    return a * b;
+}
+
+fn rand(a, b) {
+    return a + (b - a) * 0.5; // (placeholder until real RNG support)
+}
+
+let pi = 3.1415926535;
+
+// Export object
+let coolmath = {
+    add: add,
+    mul: mul,
+    rand: rand,
+    pi: pi
+};
